@@ -1,16 +1,14 @@
-## Hi there 👋
+# Soufiane Yasser
 
-<!--
-**SoufianeYasser/SoufianeYasser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Engineering student at EMSI Casablanca.
 
-Here are some ideas to get you started:
+## WaveShield · Mobile Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contributed to the security of a team-built React Native and Expo application.
+
+- Integrated Android system authentication with biometrics and device credential fallback.
+- Implemented encrypted local storage with SQLCipher and key management with Expo SecureStore.
+- Built session locking, an audit log, screen capture protection, and encrypted persistence for favorites and analysis reports.
+- Tested authentication and persistence on physical Android devices and contributed to a Web runtime fix.
+
+**Technologies:** React Native, Expo, JavaScript, SQLCipher, SecureStore, Zustand.
